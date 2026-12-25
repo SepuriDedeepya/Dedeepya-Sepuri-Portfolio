@@ -1,0 +1,36 @@
+.section-title {
+  font-size: 1.6rem;
+  font-weight: 600;
+  margin-bottom: 2rem;
+}
+
+.experience-item {
+  max-width: 850px;
+}
+
+.experience-header h3 {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-bottom: .2rem;
+}
+
+.meta {
+  font-size: .85rem;
+  color: #6b7280;
+}
+
+.summary {
+  margin: 1rem 0;
+  font-size: .95rem;
+  color: #374151;
+}
+
+.contributions {
+  padding-left: 1.2rem;
+}
+
+.contributions li {
+  margin-bottom: .75rem;
+  font-size: .95rem;
+  color: #374151;
+}
